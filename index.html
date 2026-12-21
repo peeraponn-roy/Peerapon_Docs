@@ -33,8 +33,8 @@
 
         /* --- Top Announcement Bar --- */
         .announcement-bar {
-            background-color: #f1f3f5; 
-            color: #495057;          
+            background-color: #f1f3f5;
+            color: #495057;
             font-size: 0.85rem;
             padding: 9px 0;
             font-weight: 500;
@@ -81,13 +81,13 @@
 
         .nav-left { display: flex; align-items: center; gap: 24px; }
         .logo-wrapper { display: flex; align-items: center; gap: 12px; text-decoration: none; flex-shrink: 0; cursor: pointer; }
-        
-        .logo-text { 
-            font-family: 'Plus Jakarta Sans', sans-serif; 
-            font-weight: 800; 
-            font-size: 1.15rem; 
-            letter-spacing: 0.5px; 
-            color: #0f172a; 
+
+        .logo-text {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.15rem;
+            letter-spacing: 0.5px;
+            color: #0f172a;
         }
 
         .nav-logo-img { height: 28px; width: auto; object-fit: contain; display: block; }
@@ -114,10 +114,10 @@
         .search-input::placeholder { color: #64748b; }
 
         /* --- Nav Right Contact Buttons --- */
-        .nav-right { 
-            display: flex; 
-            align-items: center; 
-            gap: 18px; 
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 18px;
         }
 
         .btn-aboutme-capsule {
@@ -212,11 +212,11 @@
         @keyframes scrollUp { 0% { transform: translateY(0); } 100% { transform: translateY(-50%); } }
         @keyframes scrollDown { 0% { transform: translateY(-50%); } 100% { transform: translateY(0); } }
 
-        .poster-item { 
-            width: 100%; 
-            height: 280px; 
-            border-radius: 12px; 
-            overflow: hidden; 
+        .poster-item {
+            width: 100%;
+            height: 280px;
+            border-radius: 12px;
+            overflow: hidden;
             background: #1e293b;
             box-shadow: 0 8px 25px rgba(0,0,0,0.6);
         }
@@ -677,13 +677,13 @@
     <div class="announcement-bar">
         <div class="marquee-track">
             <div class="marquee-content">
-                <span><strong>zlatok_document.mkv</strong></span> <span class="big-smile">☺</span> 
-                <span>รับตัดงาน & ทำสี (Video Editing & Color Grading)</span> <span class="big-smile">☺</span> 
+                <span><strong>zlatok_document.mkv</strong></span> <span class="big-smile">☺</span>
+                <span>รับตัดงาน & ทำสี (Video Editing & Color Grading)</span> <span class="big-smile">☺</span>
                 <span>zlatok_document.mkv</span> &nbsp;&nbsp;&nbsp;
             </div>
             <div class="marquee-content" aria-hidden="true">
-                <span><strong>zlatok_document.mkv</strong></span> <span class="big-smile">☺</span> 
-                <span>รับตัดงาน & ทำสี (Video Editing & Color Grading)</span> <span class="big-smile">☺</span> 
+                <span><strong>zlatok_document.mkv</strong></span> <span class="big-smile">☺</span>
+                <span>รับตัดงาน & ทำสี (Video Editing & Color Grading)</span> <span class="big-smile">☺</span>
                 <span>zlatok_document.mkv</span> &nbsp;&nbsp;&nbsp;
             </div>
         </div>
@@ -821,6 +821,8 @@
                 <button class="sub-btn" onclick="filterSub('podcast', this)">Podcast / Talk</button>
                 <button class="sub-btn" onclick="filterSub('cinematic', this)">Cinematic / Pre-wedding</button>
                 <button class="sub-btn" onclick="filterSub('aftermovie', this)">After Movie</button>
+                <button class="sub-btn" onclick="filterSub('corporate', this)">Corporate Video / Profile</button>
+                <button class="sub-btn" onclick="filterSub('shortfilm', this)">Short Film</button>
             </div>
         </div>
 
@@ -853,6 +855,10 @@
                     After Movie
                     <span>ไฮไลต์งานอีเวนต์และแข่งขัน</span>
                 </a>
+                <a href="#corporateSection" class="category-box-card">
+                    Corporate Video / Profile
+                    <span>วิดีโอองค์กร แคมเปญ และโปรไฟล์</span>
+                </a>
             </div>
         </div>
 
@@ -869,7 +875,7 @@
                 <div class="card-content">
                     <span class="category-tag">TV / Documentary</span>
                     <h3>คนค้นฅน The Explorer</h3>
-                    <p>งานตัดต่อและทำสี I สารคดีสำรวจมนุษย์</p>
+                    <p>งานตัดต่อและทำสี | สารคดีสำรวจมนุษย์</p>
                     <div class="tech-tags">
                         <span class="tech-badge">EDITOR / COLOR GRADING</span>
                     </div>
@@ -917,6 +923,20 @@
                     </div>
                 </div>
             </a>
+
+            <a href="https://youtu.be/PThdEitXPMk?list=PLc6EfuKFtZrIzJtEFx48BFSEeJz55i5gt" target="_blank" class="portfolio-card" data-category="edit color tv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/PThdEitXPMk/maxresdefault.jpg" alt="EP.8 | NineStar Studios Presents: The Newbie Audition 2025 - Last Performance" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/PThdEitXPMk/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">TV / Documentary</span>
+                    <h3>EP.8 | NineStar Studios Presents: The Newbie Audition 2025 - Last Performance</h3>
+                    <p>รายการออดิชันเพื่อหาศิลปินและนักแสดงคนใหม่ของค่าย NineStar Studios</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
         </div>
 
         <!-- 2. หมวดหมู่ Music Video -->
@@ -925,6 +945,33 @@
         </div>
 
         <div class="portfolio-grid" data-group="mv">
+            <a href="https://www.youtube.com/watch?v=F-fcgww1FS4" target="_blank" class="portfolio-card" data-category="edit color mv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/F-fcgww1FS4/maxresdefault.jpg" alt="กระสุนนัดสุดท้าย - คาวบอยlazer - official mv" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/F-fcgww1FS4/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Music Video</span>
+                    <h3>กระสุนนัดสุดท้าย - คาวบอยlazer - official mv</h3>
+                    <p>งานตัดต่อและเกรดสีมิวสิกวิดีโอเพลง กระสุนนัดสุดท้าย - คาวบอยlazer</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+            <a href="https://youtu.be/rOL6ovTe3Jo" target="_blank" class="portfolio-card" data-category="color mv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/rOL6ovTe3Jo/maxresdefault.jpg" alt="โฉมนาง - MAYA (COVER) Original - Got Jakraphan" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/rOL6ovTe3Jo/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Music Video</span>
+                    <h3>โฉมนาง - MAYA (COVER) Original - Got Jakraphan</h3>
+                    <p>งานเกรดสีมิวสิกวิดีโอเพลง โฉมนาง — MAYA</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
             <a href="https://youtu.be/3TuAoFVhWAA" target="_blank" class="portfolio-card" data-category="edit color mv">
                 <div class="card-thumbnail">
                     <img src="https://img.youtube.com/vi/3TuAoFVhWAA/maxresdefault.jpg" alt="แบก - FREEHAND [Unofficial MV]" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/3TuAoFVhWAA/hqdefault.jpg';">
@@ -1036,6 +1083,91 @@
                     </div>
                 </div>
             </a>
+
+            <a href="https://youtu.be/aaJbB0j2BVg" target="_blank" class="portfolio-card" data-category="edit color mv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/aaJbB0j2BVg/maxresdefault.jpg" alt="เธอบอกให้ฉันลืมกันไป - SIRZKATE (Official Music Video)" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/aaJbB0j2BVg/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Music Video</span>
+                    <h3>เธอบอกให้ฉันลืมกันไป - SIRZKATE (Official Music Video)</h3>
+                    <p>งานตัดต่อและเกรดสีมิวสิกวิดีโอเพลง เธอบอกให้ฉันลืมกันไป - SIRZKATE</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtu.be/JUa7P7wU01s" target="_blank" class="portfolio-card" data-category="edit color mv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/JUa7P7wU01s/maxresdefault.jpg" alt="BITTERSWEET - ทุกครั้งที่สบตา【Official MV】" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/JUa7P7wU01s/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Music Video</span>
+                    <h3>BITTERSWEET - ทุกครั้งที่สบตา【Official MV】</h3>
+                    <p>งานตัดต่อและเกรดสีมิวสิกวิดีโอเพลง ทุกครั้งที่สบตา - BITTERSWEET</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtu.be/fxtvZ6NW1zE" target="_blank" class="portfolio-card" data-category="edit color mv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/fxtvZ6NW1zE/maxresdefault.jpg" alt="ไววิทย์ - ถนนข้าวสาร (Official Video) เวอร์ชั่นขาวดำ" style="filter: grayscale(100%);" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/fxtvZ6NW1zE/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Music Video</span>
+                    <h3>ไววิทย์ - ถนนข้าวสาร (Official Video)</h3>
+                    <p>งานตัดต่อและเกรดสีมิวสิกวิดีโอเพลง ถนนข้าวสาร - ไววิทย์ (เวอร์ชั่นขาวดำ)</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">เวอร์ชั่นขาวดำ</span>
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtu.be/t8k68FsH5vI" target="_blank" class="portfolio-card" data-category="edit color mv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/t8k68FsH5vI/maxresdefault.jpg" alt="MV — t8k68FsH5vI" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/t8k68FsH5vI/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Music Video</span>
+                    <h3>Music Video — t8k68FsH5vI</h3>
+                    <p>งานตัดต่อและเกรดสีมิวสิกวิดีโอ</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtu.be/WTiN_TeruGI" target="_blank" class="portfolio-card" data-category="edit mv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/WTiN_TeruGI/maxresdefault.jpg" alt="MV — WTiN_TeruGI" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/WTiN_TeruGI/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Music Video</span>
+                    <h3>Music Video — WTiN_TeruGI</h3>
+                    <p>งานตัดต่อมิวสิกวิดีโอ (ตัดต่ออย่างเดียว)</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtu.be/4OGvHZ2-ASo" target="_blank" class="portfolio-card" data-category="edit color mv">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/4OGvHZ2-ASo/maxresdefault.jpg" alt="The Doorman - คำบางคำ | (Official Audio)" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/4OGvHZ2-ASo/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Music Video</span>
+                    <h3>The Doorman - คำบางคำ | (Official Audio)</h3>
+                    <p>งานตัดต่อและเกรดสีมิวสิกวิดีโอ / เพลง คำบางคำ - The Doorman</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
         </div>
 
         <!-- 3. หมวดหมู่ Podcast / Talk -->
@@ -1141,6 +1273,20 @@
                     </div>
                 </div>
             </a>
+
+            <a href="https://youtu.be/WBpp7nY8-D0" target="_blank" class="portfolio-card" data-category="edit color cinematic wedding">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/WBpp7nY8-D0/maxresdefault.jpg" alt="Wedding — WBpp7nY8-D0" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/WBpp7nY8-D0/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Wedding / Pre-wedding</span>
+                    <h3>Wedding Film — WBpp7nY8-D0</h3>
+                    <p>งานตัดต่อและเกรดสีวิดีโองานแต่งงาน</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
         </div>
 
         <!-- 6. หมวดหมู่ After Movie -->
@@ -1179,11 +1325,11 @@
 
             <a href="https://youtu.be/k1JhwZsvWew" target="_blank" class="portfolio-card" data-category="edit color aftermovie">
                 <div class="card-thumbnail">
-                    <img src="https://img.youtube.com/vi/k1JhwZsvWew/maxresdefault.jpg" alt="Corona Sunsets I Festival 2024" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/k1JhwZsvWew/hqdefault.jpg';">
+                    <img src="https://img.youtube.com/vi/k1JhwZsvWew/maxresdefault.jpg" alt="Corona Sunsets | Festival 2024" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/k1JhwZsvWew/hqdefault.jpg';">
                 </div>
                 <div class="card-content">
                     <span class="category-tag">After Movie / Highlight</span>
-                    <h3>Corona Sunsets I Festival 2024</h3>
+                    <h3>Corona Sunsets | Festival 2024</h3>
                     <p>งานตัดต่อและเกรดสี After Movie บรรยากาศ Corona Sunsets Sessions</p>
                     <div class="tech-tags">
                         <span class="tech-badge">EDITOR / COLOR GRADING</span>
@@ -1207,12 +1353,12 @@
 
             <a href="https://youtu.be/I9N7Nbj0YGk" target="_blank" class="portfolio-card" data-category="edit color aftermovie">
                 <div class="card-thumbnail">
-                    <img src="https://img.youtube.com/vi/I9N7Nbj0YGk/maxresdefault.jpg" alt="Makro I Shohuay15" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/I9N7Nbj0YGk/hqdefault.jpg';">
+                    <img src="https://img.youtube.com/vi/I9N7Nbj0YGk/maxresdefault.jpg" alt="Makro | Shohuay15" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/I9N7Nbj0YGk/hqdefault.jpg';">
                 </div>
                 <div class="card-content">
                     <span class="category-tag">After Movie / Highlight</span>
-                    <h3>Makro I Shohuay15</h3>
-                    <p>งานตัดต่อและเกรดสี After Movie งาน Makro I Shohuay15</p>
+                    <h3>Makro | Shohuay15</h3>
+                    <p>งานตัดต่อและเกรดสี After Movie งาน Makro | Shohuay15</p>
                     <div class="tech-tags">
                         <span class="tech-badge">EDITOR / COLOR GRADING</span>
                     </div>
@@ -1221,12 +1367,12 @@
 
             <a href="https://youtu.be/W8L1XmQ4tOE" target="_blank" class="portfolio-card" data-category="edit color aftermovie">
                 <div class="card-thumbnail">
-                    <img src="https://img.youtube.com/vi/W8L1XmQ4tOE/maxresdefault.jpg" alt="The Touch Clinic I Glow Together Shine Forever" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/W8L1XmQ4tOE/hqdefault.jpg';">
+                    <img src="https://img.youtube.com/vi/W8L1XmQ4tOE/maxresdefault.jpg" alt="The Touch Clinic | Glow Together Shine Forever" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/W8L1XmQ4tOE/hqdefault.jpg';">
                 </div>
                 <div class="card-content">
                     <span class="category-tag">After Movie / Highlight</span>
-                    <h3>The Touch Clinic I Glow Together Shine Forever</h3>
-                    <p>งานตัดต่อและเกรดสี After Movie งาน The Touch Clinic I Glow Together Shine Forever</p>
+                    <h3>The Touch Clinic | Glow Together Shine Forever</h3>
+                    <p>งานตัดต่อและเกรดสี After Movie งาน The Touch Clinic | Glow Together Shine Forever</p>
                     <div class="tech-tags">
                         <span class="tech-badge">EDITOR / COLOR GRADING</span>
                     </div>
@@ -1235,11 +1381,11 @@
 
             <a href="https://youtube.com/shorts/g5xESYqFXpc" target="_blank" class="portfolio-card" data-category="edit color aftermovie">
                 <div class="card-thumbnail">
-                    <img src="https://img.youtube.com/vi/g5xESYqFXpc/maxresdefault.jpg" alt="Skyfall 2026 I Short01" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/g5xESYqFXpc/hqdefault.jpg';">
+                    <img src="https://img.youtube.com/vi/g5xESYqFXpc/maxresdefault.jpg" alt="Skyfall 2026 | Short01" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/g5xESYqFXpc/hqdefault.jpg';">
                 </div>
                 <div class="card-content">
                     <span class="category-tag">After Movie / Highlight</span>
-                    <h3>Skyfall 2026 I Short01</h3>
+                    <h3>Skyfall 2026 | Short01</h3>
                     <p>งานตัดต่อและเกรดสี After Movie (YouTube Shorts)</p>
                     <div class="tech-tags">
                         <span class="tech-badge">EDITOR / COLOR GRADING</span>
@@ -1249,12 +1395,124 @@
 
             <a href="https://youtube.com/shorts/V4R_lJGUAGE" target="_blank" class="portfolio-card" data-category="edit color aftermovie">
                 <div class="card-thumbnail">
-                    <img src="https://img.youtube.com/vi/V4R_lJGUAGE/maxresdefault.jpg" alt="Skyfall 2026 I Short02" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/V4R_lJGUAGE/hqdefault.jpg';">
+                    <img src="https://img.youtube.com/vi/V4R_lJGUAGE/maxresdefault.jpg" alt="Skyfall 2026 | Short02" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/V4R_lJGUAGE/hqdefault.jpg';">
                 </div>
                 <div class="card-content">
                     <span class="category-tag">After Movie / Highlight</span>
-                    <h3>Skyfall 2026 I Short02</h3>
+                    <h3>Skyfall 2026 | Short02</h3>
                     <p>งานตัดต่อและเกรดสี After Movie (YouTube Shorts)</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- 7. หมวดหมู่ Corporate Video / Profile -->
+        <div class="section-category-header" id="corporateSection" data-category-section="corporate">
+            <span class="section-category-title">Corporate Video / Profile</span>
+        </div>
+
+        <div class="portfolio-grid" data-group="corporate">
+            <a href="https://youtu.be/oSedhvaCyCg" target="_blank" class="portfolio-card" data-category="edit color corporate">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/oSedhvaCyCg/maxresdefault.jpg" alt="Corporate — oSedhvaCyCg" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/oSedhvaCyCg/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Corporate Video / Profile</span>
+                    <h3>Corporate Video — oSedhvaCyCg</h3>
+                    <p>งานตัดต่อและเกรดสีวิดีโอองค์กร</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtu.be/AB31VM96FE8" target="_blank" class="portfolio-card" data-category="edit color corporate">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/AB31VM96FE8/maxresdefault.jpg" alt="Corporate — AB31VM96FE8" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/AB31VM96FE8/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Corporate Video / Profile</span>
+                    <h3>Corporate Video — AB31VM96FE8</h3>
+                    <p>งานตัดต่อและเกรดสีวิดีโอองค์กร</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtu.be/k7SyzFC1vjA" target="_blank" class="portfolio-card" data-category="edit color corporate">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/k7SyzFC1vjA/maxresdefault.jpg" alt="UNICEF Thailand - UNICEF Box of Life" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/k7SyzFC1vjA/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Corporate Video / Profile</span>
+                    <h3>UNICEF Thailand — Box of Life</h3>
+                    <p>งานตัดต่อและเกรดสีวิดีโอแคมเปญ UNICEF Box of Life ร่วมกับมาดามแป้ง ชาคริต เจมส์ จิ และปอป้อ</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://www.youtube.com/playlist?list=PLaRQldznJ35g" target="_blank" class="portfolio-card" data-category="edit color corporate">
+                <div class="card-thumbnail">
+                    <img src="images/Corporate/CHANGE%20FOR%20THE%20BETTER.png" alt="Election Interview | เลือกตั้งสภาวิชาชีพบัญชี 2024" onerror="this.onerror=null; this.src='images/logo/logo.png';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Corporate Video / Profile</span>
+                    <h3>Election Interview | เลือกตั้งสภาวิชาชีพบัญชี 2024</h3>
+                    <p>รวมคลิปสัมภาษณ์และมุมมองผู้สมัครเลือกตั้งสภาวิชาชีพบัญชี 2024</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtube.com/playlist?list=PLd2dFZAD9z7M&si=j2kCKNk0h27LXQa1" target="_blank" class="portfolio-card" data-category="edit color corporate">
+                <div class="card-thumbnail">
+                    <img src="images/Corporate/tisco%20the%20series.png" alt="TISCO | โอกาส สร้างได้ เดอะซีรีส์" onerror="this.onerror=null; this.src='images/logo/logo.png';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Corporate Video / Profile</span>
+                    <h3>TISCO | โอกาส สร้างได้ เดอะซีรีส์</h3>
+                    <p>ชุดสารคดีสั้นสะท้อนการสร้างโอกาสและคุณค่าสู่สังคมจากกลุ่มทิสโก้</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://youtube.com/playlist?list=PLFR7ijJbSXJU&si=Z0uhd6SMKW6WCYCa" target="_blank" class="portfolio-card" data-category="edit color corporate">
+                <div class="card-thumbnail">
+                    <img src="images/Corporate/corporate-playlist.png" alt="Election Interview I เลือกตั้งสภาวิชาชีพบัญชี 2026" onerror="this.onerror=null; this.src='images/logo/logo.png';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Corporate Video / Profile</span>
+                    <h3>Election Interview I เลือกตั้งสภาวิชาชีพบัญชี 2026</h3>
+                    <p>รวมคลิปสัมภาษณ์และมุมมองผู้สมัครเลือกตั้งสภาวิชาชีพบัญชี 2026</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">EDITOR / COLOR GRADING</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- 8. หมวดหมู่ Short Film -->
+        <div class="section-category-header" id="shortfilmSection" data-category-section="shortfilm">
+            <span class="section-category-title">Short Film</span>
+        </div>
+
+        <div class="portfolio-grid" data-group="shortfilm">
+            <a href="https://youtu.be/0iAoDthIOFc" target="_blank" class="portfolio-card" data-category="edit color shortfilm">
+                <div class="card-thumbnail">
+                    <img src="https://img.youtube.com/vi/0iAoDthIOFc/maxresdefault.jpg" alt="Short Film — 0iAoDthIOFc" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/0iAoDthIOFc/hqdefault.jpg';">
+                </div>
+                <div class="card-content">
+                    <span class="category-tag">Short Film</span>
+                    <h3>Short Film — 0iAoDthIOFc</h3>
+                    <p>งานตัดต่อและเกรดสีหนังสั้น</p>
                     <div class="tech-tags">
                         <span class="tech-badge">EDITOR / COLOR GRADING</span>
                     </div>
@@ -1292,7 +1550,7 @@
                         <img src="images/logo/logo.png" alt="Peerapon Roykaew" class="about-avatar-large" onerror="this.onerror=null; this.src='logo.png';">
                         <div class="about-name">PEERAPON ROYKAEW</div>
                         <div class="about-role">Video Editor & Colorist Specialist</div>
-                        
+
                         <div class="about-info-list">
                             <div class="about-info-item">
                                 <span>Based In</span>
@@ -1350,7 +1608,7 @@
         <div class="modal-box" onclick="event.stopPropagation()">
             <button class="modal-close-btn" onclick="closeModal('explorerModal', event)">×</button>
             <img src="images/TV/TheExplorer.jpg" alt="The Explorer" class="modal-header-img" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/eumv6xZex40/maxresdefault.jpg';">
-            
+
             <div class="modal-body">
                 <span class="category-tag">TV / Documentary</span>
                 <h3 style="font-size: 1.4rem; color: #0f172a; font-weight: 800; margin-bottom: 4px;">คนค้นฅน The Explorer</h3>
@@ -1444,7 +1702,7 @@
         <div class="modal-box" onclick="event.stopPropagation()">
             <button class="modal-close-btn" onclick="closeModal('ghostModal', event)">×</button>
             <img src="images/TV/ghoststories.png" alt="ภูตผีวิถีฅน" class="modal-header-img" onerror="this.onerror=null; this.src='ghoststories.jpg';">
-            
+
             <div class="modal-body">
                 <span class="category-tag">TV / Documentary</span>
                 <h3 style="font-size: 1.4rem; color: #0f172a; font-weight: 800; margin-bottom: 4px;">สารคดี ภูตผีวิถีฅน</h3>
